@@ -120,7 +120,12 @@ Matplotlib
 
 Seaborn
 
+* Author 
 
+Meenakshi Rajpurohit 
+Data Analyst 
+
+Contact: imeenakshii28@gmail.com
 
 
 Jupyter Notebook
