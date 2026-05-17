@@ -1,3 +1,6 @@
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/aee20601-1c33-482c-bb2c-e30d6448f56c" />
+
+
 🍷 Red Wine Quality Analysis
 
 A Data Exploration & Insight Discovery Project
