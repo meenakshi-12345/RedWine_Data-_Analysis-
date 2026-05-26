@@ -126,6 +126,7 @@ Seaborn
 * Author 
 
 Meenakshi Rajpurohit 
+Btech CSE Student
 Data Analyst 
 
 Contact: imeenakshii28@gmail.com
